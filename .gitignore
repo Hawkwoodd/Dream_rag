@@ -1,4 +1,25 @@
+# 密钥
+.env
+.env.*
+
+# 本地大模型权重（2.2GB，别人 clone 后自行下载）
 bge-m3/
 settings.json
 requirements-v1.0.md
 
+# IDE
+.vscode/
+
+
+
+# 本地数据（后续 W1 起会用到）
+data/
+qdrant_storage/
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
