@@ -44,7 +44,7 @@ def check_embedding() -> None:
 
 
 if __name__ == "__main__":
-    print("=== DeepSeek ===")
-    check_deepseek()
+    #print("=== DeepSeek ===")
+    #check_deepseek()
     print("=== bge-m3 ===")
     check_embedding()
