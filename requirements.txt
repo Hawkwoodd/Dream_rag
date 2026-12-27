@@ -1,0 +1,4 @@
+openai==3.76.1
+python-dotenv==1.2.2
+sentence_transformers==6.3.0
+torch==2.16.0
