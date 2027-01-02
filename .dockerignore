@@ -1,0 +1,20 @@
+# secrets / local data / model weights: mount at runtime instead
+.env
+.env.*
+bge-m3/
+data/
+eval/eval_qdrant/
+*.db
+*.sqlite3
+
+# git / IDE / caches
+.git/
+.gitignore
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+streamlit_app.log

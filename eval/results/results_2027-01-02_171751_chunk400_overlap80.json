@@ -1,0 +1,1778 @@
+{
+  "summary": {
+    "n": 30,
+    "top_k": 5,
+    "threshold": null,
+    "recall_at_k": 1.0,
+    "recall_at_1": 0.9666666666666667,
+    "mrr": 0.9833333333333333
+  },
+  "by_language": {
+    "ko": {
+      "n": 18,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    "zh": {
+      "n": 6,
+      "recall_at_k": 1.0,
+      "mrr": 0.9166666666666666
+    },
+    "en": {
+      "n": 6,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    }
+  },
+  "results": [
+    {
+      "id": "q01",
+      "language": "ko",
+      "question": "입사 첫해 연차휴가는 며칠이고, 최대 몇 일까지 부여되나요?",
+      "gold_document": "01_hr_leave_policy",
+      "gold_section": "연차휴가",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.750422,
+          "title": "01_hr_leave_policy",
+          "section": "연차휴가",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "입사 첫해에는 15일의 연차휴가가 발생한다. 3년 이상 근속한 경우 매 2년마다 1일씩 추가되며, 최대 25일까지 부여된다. 연차는 1일 단위 또는 반일(0.5일) 단위로 사용할 수 있다. 연차 사용은 최소 3일 전"
+        },
+        {
+          "rank": 2,
+          "score": 0.61076,
+          "title": "01_hr_leave_policy",
+          "section": "육아휴직",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "만 8세 이하 또는 초등학교 2학년 이하의 자녀를 둔 구성원은 최대 1년의 육아휴직을 사용할 수 있다. 육아휴직은 분할하여 사용할 수 있으며, 1회 사용 기간은 최소 3개월이다. 육아휴직 기간의 급여는 통상임금의 8"
+        },
+        {
+          "rank": 3,
+          "score": 0.583589,
+          "title": "01_hr_leave_policy",
+          "section": "병가",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "연간 10일의 유급 병가를 사용할 수 있다. 병가가 3일을 초과하는 경우에는 의료기관의 진단서를 인사팀에 제출해야 한다. 5일 이상 연속으로 병가를 사용하는 경우에는 진단서와 함께 치료 계획서를 제출한다. 병가는 연"
+        },
+        {
+          "rank": 4,
+          "score": 0.533664,
+          "title": "05_it_onboarding",
+          "section": "입사 첫날 계정",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "인사팀은 신규 입사자의 계정을 입사 3영업일 전에 신청한다. 이메일과 그룹웨어 계정은 입사 당일 오전 10시까지 발급된다. 신규 입사자는 초기 비밀번호를 첫 로그인 시 반드시 변경하고 MFA를 등록해야 한다. 계정에"
+        },
+        {
+          "rank": 5,
+          "score": 0.515642,
+          "title": "01_hr_leave_policy",
+          "section": "경조휴가",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "경조휴가는 다음과 같이 부여한다. 본인 결혼은 5일, 배우자 출산은 10일, 부모 또는 배우자 부모의 사망은 5일, 자녀의 사망은 10일이다. 형제자매의 결혼은 2일, 조부모의 사망은 2일이다. 경조휴가를 신청할 때"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "language": "ko",
+      "question": "병가는 연간 며칠이며, 진단서가 필요한 경우는 언제인가요?",
+      "gold_document": "01_hr_leave_policy",
+      "gold_section": "병가",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.692499,
+          "title": "01_hr_leave_policy",
+          "section": "병가",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "연간 10일의 유급 병가를 사용할 수 있다. 병가가 3일을 초과하는 경우에는 의료기관의 진단서를 인사팀에 제출해야 한다. 5일 이상 연속으로 병가를 사용하는 경우에는 진단서와 함께 치료 계획서를 제출한다. 병가는 연"
+        },
+        {
+          "rank": 2,
+          "score": 0.48526,
+          "title": "02_expense_policy",
+          "section": "영수증 및 정산 기한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "출장 및 비용 사용 후 정산은 출장 종료일로부터 7영업일 이내에 제출해야 한다. 영수증 원본 또는 전자영수증을 반드시 첨부해야 하며, 영수증이 없는 경우에는 사용 사유서와 팀장 확인을 첨부한다. 정산 기한을 초과한 "
+        },
+        {
+          "rank": 3,
+          "score": 0.478444,
+          "title": "01_hr_leave_policy",
+          "section": "경조휴가",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "경조휴가는 다음과 같이 부여한다. 본인 결혼은 5일, 배우자 출산은 10일, 부모 또는 배우자 부모의 사망은 5일, 자녀의 사망은 10일이다. 형제자매의 결혼은 2일, 조부모의 사망은 2일이다. 경조휴가를 신청할 때"
+        },
+        {
+          "rank": 4,
+          "score": 0.471778,
+          "title": "01_hr_leave_policy",
+          "section": "연차휴가",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "입사 첫해에는 15일의 연차휴가가 발생한다. 3년 이상 근속한 경우 매 2년마다 1일씩 추가되며, 최대 25일까지 부여된다. 연차는 1일 단위 또는 반일(0.5일) 단위로 사용할 수 있다. 연차 사용은 최소 3일 전"
+        },
+        {
+          "rank": 5,
+          "score": 0.464067,
+          "title": "02_expense_policy",
+          "section": "출장 신청 및 승인",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "출장을 계획하는 구성원은 출장 시작 5영업일 전에 그룹웨어에 출장 신청서를 제출해야 한다. 국내 출장은 팀장의 승인으로 완료되며, 해외 출장은 팀장과 부서장의 승인 후 재무팀의 확인을 받아야 한다. 출장 신청서에는 "
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "language": "ko",
+      "question": "본인 결혼과 배우자 출산 시 각각 며칠의 경조휴가를 받을 수 있나요?",
+      "gold_document": "01_hr_leave_policy",
+      "gold_section": "경조휴가",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.705354,
+          "title": "01_hr_leave_policy",
+          "section": "경조휴가",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "경조휴가는 다음과 같이 부여한다. 본인 결혼은 5일, 배우자 출산은 10일, 부모 또는 배우자 부모의 사망은 5일, 자녀의 사망은 10일이다. 형제자매의 결혼은 2일, 조부모의 사망은 2일이다. 경조휴가를 신청할 때"
+        },
+        {
+          "rank": 2,
+          "score": 0.567644,
+          "title": "01_hr_leave_policy",
+          "section": "육아휴직",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "만 8세 이하 또는 초등학교 2학년 이하의 자녀를 둔 구성원은 최대 1년의 육아휴직을 사용할 수 있다. 육아휴직은 분할하여 사용할 수 있으며, 1회 사용 기간은 최소 3개월이다. 육아휴직 기간의 급여는 통상임금의 8"
+        },
+        {
+          "rank": 3,
+          "score": 0.503149,
+          "title": "01_hr_leave_policy",
+          "section": "병가",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "연간 10일의 유급 병가를 사용할 수 있다. 병가가 3일을 초과하는 경우에는 의료기관의 진단서를 인사팀에 제출해야 한다. 5일 이상 연속으로 병가를 사용하는 경우에는 진단서와 함께 치료 계획서를 제출한다. 병가는 연"
+        },
+        {
+          "rank": 4,
+          "score": 0.475916,
+          "title": "01_hr_leave_policy",
+          "section": "연차휴가",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "입사 첫해에는 15일의 연차휴가가 발생한다. 3년 이상 근속한 경우 매 2년마다 1일씩 추가되며, 최대 25일까지 부여된다. 연차는 1일 단위 또는 반일(0.5일) 단위로 사용할 수 있다. 연차 사용은 최소 3일 전"
+        },
+        {
+          "rank": 5,
+          "score": 0.45665,
+          "title": "01_hr_leave_policy",
+          "section": "재택근무",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "재택근무는 주 2일까지 가능하며, 팀장의 사전 승인이 필요하다. 화요일과 목요일을 재택근무 권장일로 운영한다. 재택근무 중에는 회사 VPN과 다중 인증(MFA)을 반드시 사용해야 하며, 공용 Wi-Fi 사용은 금지한"
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "language": "zh",
+      "question": "员工每周最多可以远程办公几天？需要谁批准？",
+      "gold_document": "01_hr_leave_policy",
+      "gold_section": "재택근무",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.665248,
+          "title": "01_hr_leave_policy",
+          "section": "재택근무",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "재택근무는 주 2일까지 가능하며, 팀장의 사전 승인이 필요하다. 화요일과 목요일을 재택근무 권장일로 운영한다. 재택근무 중에는 회사 VPN과 다중 인증(MFA)을 반드시 사용해야 하며, 공용 Wi-Fi 사용은 금지한"
+        },
+        {
+          "rank": 2,
+          "score": 0.532637,
+          "title": "04_security_policy",
+          "section": "외부 공유",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "기밀 데이터와 개인정보를 외부에 공유할 때는 부서장의 승인을 받아야 한다. 링크 공유를 사용하는 경우에는 접근 암호를 설정하고 링크 만료 기간을 7일로 제한해야 한다. 외부로 이메일을 발송할 때는 수신자와 첨부 파일"
+        },
+        {
+          "rank": 3,
+          "score": 0.515924,
+          "title": "01_hr_leave_policy",
+          "section": "병가",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "연간 10일의 유급 병가를 사용할 수 있다. 병가가 3일을 초과하는 경우에는 의료기관의 진단서를 인사팀에 제출해야 한다. 5일 이상 연속으로 병가를 사용하는 경우에는 진단서와 함께 치료 계획서를 제출한다. 병가는 연"
+        },
+        {
+          "rank": 4,
+          "score": 0.51062,
+          "title": "05_it_onboarding",
+          "section": "VPN 및 원격 접속",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "VPN이 필요한 구성원은 IT 포털에서 VPN을 신청해야 한다. 팀장의 승인 후 1영업일 이내에 VPN 계정이 개통된다. VPN 접속 시에는 MFA가 필수이며, 공용 Wi-Fi에서 VPN 없이 업무 시스템에 접속하는"
+        },
+        {
+          "rank": 5,
+          "score": 0.507152,
+          "title": "02_expense_policy",
+          "section": "출장 신청 및 승인",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "출장을 계획하는 구성원은 출장 시작 5영업일 전에 그룹웨어에 출장 신청서를 제출해야 한다. 국내 출장은 팀장의 승인으로 완료되며, 해외 출장은 팀장과 부서장의 승인 후 재무팀의 확인을 받아야 한다. 출장 신청서에는 "
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "language": "en",
+      "question": "What are the standard working hours and core hours?",
+      "gold_document": "01_hr_leave_policy",
+      "gold_section": "근무시간 및 근무지",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.644588,
+          "title": "01_hr_leave_policy",
+          "section": "근무시간 및 근무지",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaWorks(노바웍스)의 표준 근무시간은 09:00~18:00이며, 점심시간은 12:00~13:00이다. 핵심 근무시간(Core Time)은 10:00~16:00으로, 모든 구성원은 이 시간 동안 근무 상태를 "
+        },
+        {
+          "rank": 2,
+          "score": 0.536265,
+          "title": "05_it_onboarding",
+          "section": "IT 지원 시간",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "IT 지원팀은 평일 09:00~18:00에 운영하며 점심시간 12:00~13:00에는 전화 지원이 제한된다. 일반 문의의 응답 목표 시간은 4시간이며, 긴급 장애는 24시간 당직 번호로 연락할 수 있다. 긴급 장애의"
+        },
+        {
+          "rank": 3,
+          "score": 0.46231,
+          "title": "01_hr_leave_policy",
+          "section": "재택근무",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "재택근무는 주 2일까지 가능하며, 팀장의 사전 승인이 필요하다. 화요일과 목요일을 재택근무 권장일로 운영한다. 재택근무 중에는 회사 VPN과 다중 인증(MFA)을 반드시 사용해야 하며, 공용 Wi-Fi 사용은 금지한"
+        },
+        {
+          "rank": 4,
+          "score": 0.45362,
+          "title": "06_customer_support_faq",
+          "section": "지원 채널 및 시간",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk 고객 지원은 이메일(support@novadesk.example), 채팅, 전화(1600-0000)로 제공한다. 지원 시간은 평일 09:00~18:00이며 주말과 공휴일은 휴무이다. 긴급 장애는 24"
+        },
+        {
+          "rank": 5,
+          "score": 0.428731,
+          "title": "02_expense_policy",
+          "section": "해외 출장",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "해외 출장 항공권은 비행시간 6시간 이상일 경우 비즈니스 클래스를, 6시간 미만일 경우 이코노미 클래스를 원칙으로 한다. 숙박비 상한은 뉴욕·런던·도쿄 1박당 35만 원, 기타 지역 1박당 25만 원이다. 일비는 1"
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "language": "ko",
+      "question": "국내 출장 시 숙박비 한도는 얼마인가요?",
+      "gold_document": "02_expense_policy",
+      "gold_section": "국내 출장",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.74893,
+          "title": "02_expense_policy",
+          "section": "국내 출장",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "국내 출장 숙박비는 1박당 15만 원, 수도권(서울·경기·인천)은 1박당 18만 원까지 지원한다. 교통비는 KTX 일반실, 고속버스, 시외버스 등 실제 사용 금액을 지원한다. 일비는 1일 3만 원이다. 출장 기간 중"
+        },
+        {
+          "rank": 2,
+          "score": 0.713927,
+          "title": "02_expense_policy",
+          "section": "해외 출장",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "해외 출장 항공권은 비행시간 6시간 이상일 경우 비즈니스 클래스를, 6시간 미만일 경우 이코노미 클래스를 원칙으로 한다. 숙박비 상한은 뉴욕·런던·도쿄 1박당 35만 원, 기타 지역 1박당 25만 원이다. 일비는 1"
+        },
+        {
+          "rank": 3,
+          "score": 0.544974,
+          "title": "02_expense_policy",
+          "section": "출장 신청 및 승인",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "출장을 계획하는 구성원은 출장 시작 5영업일 전에 그룹웨어에 출장 신청서를 제출해야 한다. 국내 출장은 팀장의 승인으로 완료되며, 해외 출장은 팀장과 부서장의 승인 후 재무팀의 확인을 받아야 한다. 출장 신청서에는 "
+        },
+        {
+          "rank": 4,
+          "score": 0.516006,
+          "title": "02_expense_policy",
+          "section": "식대 및 접대비",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "업무 식대는 1인 1식당 2만 원까지 지원한다. 거래처 접대비는 1인당 5만 원까지 사용할 수 있으며, 1회 사용 금액이 50만 원을 초과하는 경우 대표이사의 사전 승인이 필요하다. 접대비에는 주류가 포함되며, 접대"
+        },
+        {
+          "rank": 5,
+          "score": 0.494501,
+          "title": "01_hr_leave_policy",
+          "section": "육아휴직",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "만 8세 이하 또는 초등학교 2학년 이하의 자녀를 둔 구성원은 최대 1년의 육아휴직을 사용할 수 있다. 육아휴직은 분할하여 사용할 수 있으며, 1회 사용 기간은 최소 3개월이다. 육아휴직 기간의 급여는 통상임금의 8"
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "language": "ko",
+      "question": "해외 출장 항공권은 어떤 좌석 등급을 이용하나요?",
+      "gold_document": "02_expense_policy",
+      "gold_section": "해외 출장",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.66876,
+          "title": "02_expense_policy",
+          "section": "해외 출장",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "해외 출장 항공권은 비행시간 6시간 이상일 경우 비즈니스 클래스를, 6시간 미만일 경우 이코노미 클래스를 원칙으로 한다. 숙박비 상한은 뉴욕·런던·도쿄 1박당 35만 원, 기타 지역 1박당 25만 원이다. 일비는 1"
+        },
+        {
+          "rank": 2,
+          "score": 0.514417,
+          "title": "02_expense_policy",
+          "section": "출장 신청 및 승인",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "출장을 계획하는 구성원은 출장 시작 5영업일 전에 그룹웨어에 출장 신청서를 제출해야 한다. 국내 출장은 팀장의 승인으로 완료되며, 해외 출장은 팀장과 부서장의 승인 후 재무팀의 확인을 받아야 한다. 출장 신청서에는 "
+        },
+        {
+          "rank": 3,
+          "score": 0.508487,
+          "title": "02_expense_policy",
+          "section": "국내 출장",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "국내 출장 숙박비는 1박당 15만 원, 수도권(서울·경기·인천)은 1박당 18만 원까지 지원한다. 교통비는 KTX 일반실, 고속버스, 시외버스 등 실제 사용 금액을 지원한다. 일비는 1일 3만 원이다. 출장 기간 중"
+        },
+        {
+          "rank": 4,
+          "score": 0.422667,
+          "title": "01_hr_leave_policy",
+          "section": "병가",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "연간 10일의 유급 병가를 사용할 수 있다. 병가가 3일을 초과하는 경우에는 의료기관의 진단서를 인사팀에 제출해야 한다. 5일 이상 연속으로 병가를 사용하는 경우에는 진단서와 함께 치료 계획서를 제출한다. 병가는 연"
+        },
+        {
+          "rank": 5,
+          "score": 0.407527,
+          "title": "02_expense_policy",
+          "section": "영수증 및 정산 기한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "출장 및 비용 사용 후 정산은 출장 종료일로부터 7영업일 이내에 제출해야 한다. 영수증 원본 또는 전자영수증을 반드시 첨부해야 하며, 영수증이 없는 경우에는 사용 사유서와 팀장 확인을 첨부한다. 정산 기한을 초과한 "
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "language": "zh",
+      "question": "餐费和招待费的报销上限分别是多少？超过多少需要代表批准？",
+      "gold_document": "02_expense_policy",
+      "gold_section": "식대 및 접대비",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.661391,
+          "title": "02_expense_policy",
+          "section": "식대 및 접대비",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "업무 식대는 1인 1식당 2만 원까지 지원한다. 거래처 접대비는 1인당 5만 원까지 사용할 수 있으며, 1회 사용 금액이 50만 원을 초과하는 경우 대표이사의 사전 승인이 필요하다. 접대비에는 주류가 포함되며, 접대"
+        },
+        {
+          "rank": 2,
+          "score": 0.55689,
+          "title": "02_expense_policy",
+          "section": "해외 출장",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "해외 출장 항공권은 비행시간 6시간 이상일 경우 비즈니스 클래스를, 6시간 미만일 경우 이코노미 클래스를 원칙으로 한다. 숙박비 상한은 뉴욕·런던·도쿄 1박당 35만 원, 기타 지역 1박당 25만 원이다. 일비는 1"
+        },
+        {
+          "rank": 3,
+          "score": 0.551957,
+          "title": "02_expense_policy",
+          "section": "국내 출장",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "국내 출장 숙박비는 1박당 15만 원, 수도권(서울·경기·인천)은 1박당 18만 원까지 지원한다. 교통비는 KTX 일반실, 고속버스, 시외버스 등 실제 사용 금액을 지원한다. 일비는 1일 3만 원이다. 출장 기간 중"
+        },
+        {
+          "rank": 4,
+          "score": 0.547843,
+          "title": "02_expense_policy",
+          "section": "출장 신청 및 승인",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "출장을 계획하는 구성원은 출장 시작 5영업일 전에 그룹웨어에 출장 신청서를 제출해야 한다. 국내 출장은 팀장의 승인으로 완료되며, 해외 출장은 팀장과 부서장의 승인 후 재무팀의 확인을 받아야 한다. 출장 신청서에는 "
+        },
+        {
+          "rank": 5,
+          "score": 0.520027,
+          "title": "02_expense_policy",
+          "section": "영수증 및 정산 기한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "출장 및 비용 사용 후 정산은 출장 종료일로부터 7영업일 이내에 제출해야 한다. 영수증 원본 또는 전자영수증을 반드시 첨부해야 하며, 영수증이 없는 경우에는 사용 사유서와 팀장 확인을 첨부한다. 정산 기한을 초과한 "
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "language": "en",
+      "question": "By when must an expense report be submitted after a business trip?",
+      "gold_document": "02_expense_policy",
+      "gold_section": "영수증 및 정산 기한",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.683227,
+          "title": "02_expense_policy",
+          "section": "영수증 및 정산 기한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "출장 및 비용 사용 후 정산은 출장 종료일로부터 7영업일 이내에 제출해야 한다. 영수증 원본 또는 전자영수증을 반드시 첨부해야 하며, 영수증이 없는 경우에는 사용 사유서와 팀장 확인을 첨부한다. 정산 기한을 초과한 "
+        },
+        {
+          "rank": 2,
+          "score": 0.670624,
+          "title": "02_expense_policy",
+          "section": "출장 신청 및 승인",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "출장을 계획하는 구성원은 출장 시작 5영업일 전에 그룹웨어에 출장 신청서를 제출해야 한다. 국내 출장은 팀장의 승인으로 완료되며, 해외 출장은 팀장과 부서장의 승인 후 재무팀의 확인을 받아야 한다. 출장 신청서에는 "
+        },
+        {
+          "rank": 3,
+          "score": 0.576748,
+          "title": "02_expense_policy",
+          "section": "해외 출장",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "해외 출장 항공권은 비행시간 6시간 이상일 경우 비즈니스 클래스를, 6시간 미만일 경우 이코노미 클래스를 원칙으로 한다. 숙박비 상한은 뉴욕·런던·도쿄 1박당 35만 원, 기타 지역 1박당 25만 원이다. 일비는 1"
+        },
+        {
+          "rank": 4,
+          "score": 0.526805,
+          "title": "02_expense_policy",
+          "section": "법인카드",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "법인카드는 업무 목적으로만 사용할 수 있으며, 개인적인 사용은 금지된다. 법인카드를 사용한 경우 3영업일 이내에 영수증을 첨부하여 재무팀에 제출해야 한다. 법인카드를 분실한 경우 즉시 카드사와 재무팀에 신고하고 사용"
+        },
+        {
+          "rank": 5,
+          "score": 0.502807,
+          "title": "02_expense_policy",
+          "section": "국내 출장",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "국내 출장 숙박비는 1박당 15만 원, 수도권(서울·경기·인천)은 1박당 18만 원까지 지원한다. 교통비는 KTX 일반실, 고속버스, 시외버스 등 실제 사용 금액을 지원한다. 일비는 1일 3만 원이다. 출장 기간 중"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "language": "ko",
+      "question": "법인카드를 사용할 때 주의해야 할 점은 무엇인가요?",
+      "gold_document": "02_expense_policy",
+      "gold_section": "법인카드",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.736282,
+          "title": "02_expense_policy",
+          "section": "법인카드",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "법인카드는 업무 목적으로만 사용할 수 있으며, 개인적인 사용은 금지된다. 법인카드를 사용한 경우 3영업일 이내에 영수증을 첨부하여 재무팀에 제출해야 한다. 법인카드를 분실한 경우 즉시 카드사와 재무팀에 신고하고 사용"
+        },
+        {
+          "rank": 2,
+          "score": 0.478981,
+          "title": "02_expense_policy",
+          "section": "식대 및 접대비",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "업무 식대는 1인 1식당 2만 원까지 지원한다. 거래처 접대비는 1인당 5만 원까지 사용할 수 있으며, 1회 사용 금액이 50만 원을 초과하는 경우 대표이사의 사전 승인이 필요하다. 접대비에는 주류가 포함되며, 접대"
+        },
+        {
+          "rank": 3,
+          "score": 0.47731,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 4,
+          "score": 0.475765,
+          "title": "04_security_policy",
+          "section": "기기 보안",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "회사가 지급한 노트북은 전체 디스크 암호화가 필수이며, 5분 이상 자리를 비울 경우 자동 잠금이 설정되어야 한다. 운영체제와 백신 소프트웨어는 최신 상태로 유지해야 한다. 승인되지 않은 개인 USB 메모리 사용은 금"
+        },
+        {
+          "rank": 5,
+          "score": 0.465036,
+          "title": "04_security_policy",
+          "section": "데이터 분류",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "회사 데이터는 공개(Public), 내부(Internal), 기밀(Confidential), 개인정보(PII)의 네 가지 등급으로 분류한다. 공개 데이터는 외부에 공개할 수 있는 정보이며, 내부 데이터는 사내 구성원"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "language": "ko",
+      "question": "NovaDesk 요금제 Basic과 Pro의 가격과 제공 범위는 어떻게 다른가요?",
+      "gold_document": "03_product_manual",
+      "gold_section": "요금제",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.595499,
+          "title": "03_product_manual",
+          "section": "요금제",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "Basic 요금제는 월 39,000원이며 사용자 5명, 문서 1,000건, API 분당 60회를 제공한다. Pro 요금제는 월 99,000원이며 사용자 20명, 문서 10,000건, API 분당 300회, SSO 연"
+        },
+        {
+          "rank": 2,
+          "score": 0.579161,
+          "title": "03_product_manual",
+          "section": "API 및 제한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "NovaDesk는 REST API를 제공하며 API 키 방식으로 인증한다. 분당 호출 제한은 Basic 60회, Pro 300회, Enterprise는 계약에 따라 협의한다. 일일 호출 한도는 Basic 10,000"
+        },
+        {
+          "rank": 3,
+          "score": 0.551979,
+          "title": "06_customer_support_faq",
+          "section": "장애 SLA",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "NovaDesk는 월 가용성 99.9%를 보장한다. 월 가용성이 99.9%에 미달한 경우 월 구독료의 10%를 크레딧으로 지급한다. 가용성이 99.0%에 미달한 경우 월 구독료의 25%를 크레딧으로 지급한다. 장애 "
+        },
+        {
+          "rank": 4,
+          "score": 0.539373,
+          "title": "03_product_manual",
+          "section": "제품 개요",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk는 기업용 지식 검색과 고객지원 자동화를 위한 SaaS 제품이다. 사내 문서, 매뉴얼, FAQ, 상담 이력을 통합 검색하고, AI가 출처와 함께 답변을 제안한다. 클라우드 서비스와 온프레미스 설치를 모"
+        },
+        {
+          "rank": 5,
+          "score": 0.530056,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "language": "ko",
+      "question": "NovaDesk 하드웨어 제품의 보증 기간은 얼마인가요?",
+      "gold_document": "03_product_manual",
+      "gold_section": "보증 및 지원",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.799409,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        },
+        {
+          "rank": 2,
+          "score": 0.627884,
+          "title": "06_customer_support_faq",
+          "section": "장애 SLA",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "NovaDesk는 월 가용성 99.9%를 보장한다. 월 가용성이 99.9%에 미달한 경우 월 구독료의 10%를 크레딧으로 지급한다. 가용성이 99.0%에 미달한 경우 월 구독료의 25%를 크레딧으로 지급한다. 장애 "
+        },
+        {
+          "rank": 3,
+          "score": 0.61462,
+          "title": "06_customer_support_faq",
+          "section": "지원 채널 및 시간",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk 고객 지원은 이메일(support@novadesk.example), 채팅, 전화(1600-0000)로 제공한다. 지원 시간은 평일 09:00~18:00이며 주말과 공휴일은 휴무이다. 긴급 장애는 24"
+        },
+        {
+          "rank": 4,
+          "score": 0.606725,
+          "title": "03_product_manual",
+          "section": "제품 개요",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk는 기업용 지식 검색과 고객지원 자동화를 위한 SaaS 제품이다. 사내 문서, 매뉴얼, FAQ, 상담 이력을 통합 검색하고, AI가 출처와 함께 답변을 제안한다. 클라우드 서비스와 온프레미스 설치를 모"
+        },
+        {
+          "rank": 5,
+          "score": 0.569079,
+          "title": "03_product_manual",
+          "section": "API 및 제한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "NovaDesk는 REST API를 제공하며 API 키 방식으로 인증한다. 분당 호출 제한은 Basic 60회, Pro 300회, Enterprise는 계약에 따라 협의한다. 일일 호출 한도는 Basic 10,000"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "language": "zh",
+      "question": "Basic 和 Pro 套餐的 API 每分钟调用上限分别是多少？",
+      "gold_document": "03_product_manual",
+      "gold_section": "API 및 제한",
+      "rank": 2,
+      "recall_at_k": true,
+      "recall_at_1": false,
+      "reciprocal_rank": 0.5,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.671123,
+          "title": "03_product_manual",
+          "section": "요금제",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "Basic 요금제는 월 39,000원이며 사용자 5명, 문서 1,000건, API 분당 60회를 제공한다. Pro 요금제는 월 99,000원이며 사용자 20명, 문서 10,000건, API 분당 300회, SSO 연"
+        },
+        {
+          "rank": 2,
+          "score": 0.65061,
+          "title": "03_product_manual",
+          "section": "API 및 제한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "NovaDesk는 REST API를 제공하며 API 키 방식으로 인증한다. 분당 호출 제한은 Basic 60회, Pro 300회, Enterprise는 계약에 따라 협의한다. 일일 호출 한도는 Basic 10,000"
+        },
+        {
+          "rank": 3,
+          "score": 0.491044,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 4,
+          "score": 0.490027,
+          "title": "06_customer_support_faq",
+          "section": "장애 SLA",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "NovaDesk는 월 가용성 99.9%를 보장한다. 월 가용성이 99.9%에 미달한 경우 월 구독료의 10%를 크레딧으로 지급한다. 가용성이 99.0%에 미달한 경우 월 구독료의 25%를 크레딧으로 지급한다. 장애 "
+        },
+        {
+          "rank": 5,
+          "score": 0.481029,
+          "title": "02_expense_policy",
+          "section": "해외 출장",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "해외 출장 항공권은 비행시간 6시간 이상일 경우 비즈니스 클래스를, 6시간 미만일 경우 이코노미 클래스를 원칙으로 한다. 숙박비 상한은 뉴욕·런던·도쿄 1박당 35만 원, 기타 지역 1박당 25만 원이다. 일비는 1"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "language": "en",
+      "question": "What are the three steps to set up NovaDesk and which SSO protocol is supported?",
+      "gold_document": "03_product_manual",
+      "gold_section": "설치 및 연동",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.769235,
+          "title": "03_product_manual",
+          "section": "설치 및 연동",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "NovaDesk 도입은 세 단계로 진행된다. 첫째, 관리자 계정을 생성한다. 둘째, 워크스페이스를 생성한다. 셋째, 구성원을 초대하거나 SSO를 연동한다. SSO는 SAML 2.0을 지원하며, 일반적인 설치와 연동은"
+        },
+        {
+          "rank": 2,
+          "score": 0.613842,
+          "title": "03_product_manual",
+          "section": "제품 개요",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk는 기업용 지식 검색과 고객지원 자동화를 위한 SaaS 제품이다. 사내 문서, 매뉴얼, FAQ, 상담 이력을 통합 검색하고, AI가 출처와 함께 답변을 제안한다. 클라우드 서비스와 온프레미스 설치를 모"
+        },
+        {
+          "rank": 3,
+          "score": 0.565043,
+          "title": "03_product_manual",
+          "section": "API 및 제한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "NovaDesk는 REST API를 제공하며 API 키 방식으로 인증한다. 분당 호출 제한은 Basic 60회, Pro 300회, Enterprise는 계약에 따라 협의한다. 일일 호출 한도는 Basic 10,000"
+        },
+        {
+          "rank": 4,
+          "score": 0.547058,
+          "title": "03_product_manual",
+          "section": "주요 기능",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "NovaDesk의 주요 기능은 다음과 같다. 첫째, PDF·Markdown·HTML 문서를 통합 검색하는 기능이다. 둘째, 사용자의 질문에 AI가 자동으로 답변하고 답변의 출처를 표시하는 기능이다. 셋째, 상담 이력"
+        },
+        {
+          "rank": 5,
+          "score": 0.540152,
+          "title": "06_customer_support_faq",
+          "section": "장애 SLA",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "NovaDesk는 월 가용성 99.9%를 보장한다. 월 가용성이 99.9%에 미달한 경우 월 구독료의 10%를 크레딧으로 지급한다. 가용성이 99.0%에 미달한 경우 월 구독료의 25%를 크레딧으로 지급한다. 장애 "
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "language": "ko",
+      "question": "NovaDesk의 주요 기능에는 어떤 것들이 있나요?",
+      "gold_document": "03_product_manual",
+      "gold_section": "주요 기능",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.752992,
+          "title": "03_product_manual",
+          "section": "주요 기능",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "NovaDesk의 주요 기능은 다음과 같다. 첫째, PDF·Markdown·HTML 문서를 통합 검색하는 기능이다. 둘째, 사용자의 질문에 AI가 자동으로 답변하고 답변의 출처를 표시하는 기능이다. 셋째, 상담 이력"
+        },
+        {
+          "rank": 2,
+          "score": 0.678277,
+          "title": "03_product_manual",
+          "section": "제품 개요",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk는 기업용 지식 검색과 고객지원 자동화를 위한 SaaS 제품이다. 사내 문서, 매뉴얼, FAQ, 상담 이력을 통합 검색하고, AI가 출처와 함께 답변을 제안한다. 클라우드 서비스와 온프레미스 설치를 모"
+        },
+        {
+          "rank": 3,
+          "score": 0.577747,
+          "title": "03_product_manual",
+          "section": "설치 및 연동",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "NovaDesk 도입은 세 단계로 진행된다. 첫째, 관리자 계정을 생성한다. 둘째, 워크스페이스를 생성한다. 셋째, 구성원을 초대하거나 SSO를 연동한다. SSO는 SAML 2.0을 지원하며, 일반적인 설치와 연동은"
+        },
+        {
+          "rank": 4,
+          "score": 0.55717,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        },
+        {
+          "rank": 5,
+          "score": 0.553477,
+          "title": "03_product_manual",
+          "section": "API 및 제한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "NovaDesk는 REST API를 제공하며 API 키 방식으로 인증한다. 분당 호출 제한은 Basic 60회, Pro 300회, Enterprise는 계약에 따라 협의한다. 일일 호출 한도는 Basic 10,000"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "language": "ko",
+      "question": "비밀번호 정책은 어떻게 되나요?",
+      "gold_document": "04_security_policy",
+      "gold_section": "계정 및 비밀번호",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.684795,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 2,
+          "score": 0.621114,
+          "title": "06_customer_support_faq",
+          "section": "비밀번호 재설정",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "비밀번호를 잊은 경우 로그인 화면의 '비밀번호 찾기'를 선택한다. 가입한 이메일 주소로 재설정 링크가 발송되며, 링크는 30분간 유효하다. 비밀번호 재설정을 5회 실패한 경우 관리자 또는 고객 지원팀에 문의해야 한다"
+        },
+        {
+          "rank": 3,
+          "score": 0.576541,
+          "title": "04_security_policy",
+          "section": "기기 보안",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "회사가 지급한 노트북은 전체 디스크 암호화가 필수이며, 5분 이상 자리를 비울 경우 자동 잠금이 설정되어야 한다. 운영체제와 백신 소프트웨어는 최신 상태로 유지해야 한다. 승인되지 않은 개인 USB 메모리 사용은 금"
+        },
+        {
+          "rank": 4,
+          "score": 0.556483,
+          "title": "04_security_policy",
+          "section": "외부 공유",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "기밀 데이터와 개인정보를 외부에 공유할 때는 부서장의 승인을 받아야 한다. 링크 공유를 사용하는 경우에는 접근 암호를 설정하고 링크 만료 기간을 7일로 제한해야 한다. 외부로 이메일을 발송할 때는 수신자와 첨부 파일"
+        },
+        {
+          "rank": 5,
+          "score": 0.536164,
+          "title": "04_security_policy",
+          "section": "데이터 분류",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "회사 데이터는 공개(Public), 내부(Internal), 기밀(Confidential), 개인정보(PII)의 네 가지 등급으로 분류한다. 공개 데이터는 외부에 공개할 수 있는 정보이며, 내부 데이터는 사내 구성원"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "language": "ko",
+      "question": "MFA는 누구에게 필수이며 어떤 수단을 사용하나요?",
+      "gold_document": "04_security_policy",
+      "gold_section": "다중 인증(MFA)",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.646823,
+          "title": "04_security_policy",
+          "section": "다중 인증(MFA)",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "다중 인증(MFA)은 전 직원에게 필수이다. 관리자 계정과 외부 네트워크에서의 접속 시에도 MFA를 반드시 사용해야 한다. 인증 수단은 OTP 앱 또는 보안 키를 사용하며, SMS 인증은 예외적인 경우에만 정보보안팀"
+        },
+        {
+          "rank": 2,
+          "score": 0.492615,
+          "title": "05_it_onboarding",
+          "section": "VPN 및 원격 접속",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "VPN이 필요한 구성원은 IT 포털에서 VPN을 신청해야 한다. 팀장의 승인 후 1영업일 이내에 VPN 계정이 개통된다. VPN 접속 시에는 MFA가 필수이며, 공용 Wi-Fi에서 VPN 없이 업무 시스템에 접속하는"
+        },
+        {
+          "rank": 3,
+          "score": 0.413235,
+          "title": "01_hr_leave_policy",
+          "section": "재택근무",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "재택근무는 주 2일까지 가능하며, 팀장의 사전 승인이 필요하다. 화요일과 목요일을 재택근무 권장일로 운영한다. 재택근무 중에는 회사 VPN과 다중 인증(MFA)을 반드시 사용해야 하며, 공용 Wi-Fi 사용은 금지한"
+        },
+        {
+          "rank": 4,
+          "score": 0.390808,
+          "title": "04_security_policy",
+          "section": "기기 보안",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "회사가 지급한 노트북은 전체 디스크 암호화가 필수이며, 5분 이상 자리를 비울 경우 자동 잠금이 설정되어야 한다. 운영체제와 백신 소프트웨어는 최신 상태로 유지해야 한다. 승인되지 않은 개인 USB 메모리 사용은 금"
+        },
+        {
+          "rank": 5,
+          "score": 0.385743,
+          "title": "05_it_onboarding",
+          "section": "입사 첫날 계정",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "인사팀은 신규 입사자의 계정을 입사 3영업일 전에 신청한다. 이메일과 그룹웨어 계정은 입사 당일 오전 10시까지 발급된다. 신규 입사자는 초기 비밀번호를 첫 로그인 시 반드시 변경하고 MFA를 등록해야 한다. 계정에"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "language": "zh",
+      "question": "公司的数据分为哪几个等级？",
+      "gold_document": "04_security_policy",
+      "gold_section": "데이터 분류",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.716936,
+          "title": "04_security_policy",
+          "section": "데이터 분류",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "회사 데이터는 공개(Public), 내부(Internal), 기밀(Confidential), 개인정보(PII)의 네 가지 등급으로 분류한다. 공개 데이터는 외부에 공개할 수 있는 정보이며, 내부 데이터는 사내 구성원"
+        },
+        {
+          "rank": 2,
+          "score": 0.503487,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 3,
+          "score": 0.486409,
+          "title": "06_customer_support_faq",
+          "section": "데이터 내보내기",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "관리자는 관리자 콘솔의 '데이터 내보내기' 메뉴에서 데이터를 CSV 또는 JSON 형식으로 내보낼 수 있다. 내보내기 요청은 최대 30일 이내에 처리되며, 대용량 데이터는 분할하여 제공한다. 계약이 종료된 경우 고객"
+        },
+        {
+          "rank": 4,
+          "score": 0.46132,
+          "title": "03_product_manual",
+          "section": "API 및 제한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "NovaDesk는 REST API를 제공하며 API 키 방식으로 인증한다. 분당 호출 제한은 Basic 60회, Pro 300회, Enterprise는 계약에 따라 협의한다. 일일 호출 한도는 Basic 10,000"
+        },
+        {
+          "rank": 5,
+          "score": 0.454954,
+          "title": "03_product_manual",
+          "section": "요금제",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "Basic 요금제는 월 39,000원이며 사용자 5명, 문서 1,000건, API 분당 60회를 제공한다. Pro 요금제는 월 99,000원이며 사용자 20명, 문서 10,000건, API 분당 300회, SSO 연"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "language": "en",
+      "question": "How quickly must a security incident be reported and when is the incident report due?",
+      "gold_document": "04_security_policy",
+      "gold_section": "보안 사고 신고",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.718262,
+          "title": "04_security_policy",
+          "section": "보안 사고 신고",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "보안 사고를 발견한 구성원은 발견 즉시 1시간 이내에 정보보안팀에 신고해야 한다. 정보보안팀은 사고 접수 후 24시간 이내에 사고 보고서를 제출해야 하며, 필요 시 외부 기관에 신고한다. 구성원은 신고 전에 임의로 "
+        },
+        {
+          "rank": 2,
+          "score": 0.529368,
+          "title": "04_security_policy",
+          "section": "외부 공유",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "기밀 데이터와 개인정보를 외부에 공유할 때는 부서장의 승인을 받아야 한다. 링크 공유를 사용하는 경우에는 접근 암호를 설정하고 링크 만료 기간을 7일로 제한해야 한다. 외부로 이메일을 발송할 때는 수신자와 첨부 파일"
+        },
+        {
+          "rank": 3,
+          "score": 0.513121,
+          "title": "05_it_onboarding",
+          "section": "입사 첫날 계정",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "인사팀은 신규 입사자의 계정을 입사 3영업일 전에 신청한다. 이메일과 그룹웨어 계정은 입사 당일 오전 10시까지 발급된다. 신규 입사자는 초기 비밀번호를 첫 로그인 시 반드시 변경하고 MFA를 등록해야 한다. 계정에"
+        },
+        {
+          "rank": 4,
+          "score": 0.512417,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 5,
+          "score": 0.493777,
+          "title": "04_security_policy",
+          "section": "기기 보안",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "회사가 지급한 노트북은 전체 디스크 암호화가 필수이며, 5분 이상 자리를 비울 경우 자동 잠금이 설정되어야 한다. 운영체제와 백신 소프트웨어는 최신 상태로 유지해야 한다. 승인되지 않은 개인 USB 메모리 사용은 금"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "language": "ko",
+      "question": "기밀 데이터를 외부에 공유할 때 어떤 절차와 제한이 있나요?",
+      "gold_document": "04_security_policy",
+      "gold_section": "외부 공유",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.688283,
+          "title": "04_security_policy",
+          "section": "외부 공유",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "기밀 데이터와 개인정보를 외부에 공유할 때는 부서장의 승인을 받아야 한다. 링크 공유를 사용하는 경우에는 접근 암호를 설정하고 링크 만료 기간을 7일로 제한해야 한다. 외부로 이메일을 발송할 때는 수신자와 첨부 파일"
+        },
+        {
+          "rank": 2,
+          "score": 0.656113,
+          "title": "04_security_policy",
+          "section": "데이터 분류",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "회사 데이터는 공개(Public), 내부(Internal), 기밀(Confidential), 개인정보(PII)의 네 가지 등급으로 분류한다. 공개 데이터는 외부에 공개할 수 있는 정보이며, 내부 데이터는 사내 구성원"
+        },
+        {
+          "rank": 3,
+          "score": 0.548004,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 4,
+          "score": 0.49091,
+          "title": "04_security_policy",
+          "section": "기기 보안",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "회사가 지급한 노트북은 전체 디스크 암호화가 필수이며, 5분 이상 자리를 비울 경우 자동 잠금이 설정되어야 한다. 운영체제와 백신 소프트웨어는 최신 상태로 유지해야 한다. 승인되지 않은 개인 USB 메모리 사용은 금"
+        },
+        {
+          "rank": 5,
+          "score": 0.486028,
+          "title": "04_security_policy",
+          "section": "다중 인증(MFA)",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "다중 인증(MFA)은 전 직원에게 필수이다. 관리자 계정과 외부 네트워크에서의 접속 시에도 MFA를 반드시 사용해야 한다. 인증 수단은 OTP 앱 또는 보안 키를 사용하며, SMS 인증은 예외적인 경우에만 정보보안팀"
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "language": "ko",
+      "question": "신규 입사자의 계정은 언제 신청되고 언제 발급되나요?",
+      "gold_document": "05_it_onboarding",
+      "gold_section": "입사 첫날 계정",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.740929,
+          "title": "05_it_onboarding",
+          "section": "입사 첫날 계정",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "인사팀은 신규 입사자의 계정을 입사 3영업일 전에 신청한다. 이메일과 그룹웨어 계정은 입사 당일 오전 10시까지 발급된다. 신규 입사자는 초기 비밀번호를 첫 로그인 시 반드시 변경하고 MFA를 등록해야 한다. 계정에"
+        },
+        {
+          "rank": 2,
+          "score": 0.575143,
+          "title": "05_it_onboarding",
+          "section": "장비 지급",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "신규 입사자에게는 노트북 1대, 모니터 1대, 키보드와 마우스를 지급한다. 장비를 수령할 때는 장비 수령 확인서에 서명해야 한다. 개인 장비를 업무에 사용하는 것은 금지되며, 회사 장비에 문제가 생긴 경우 IT 지원"
+        },
+        {
+          "rank": 3,
+          "score": 0.558672,
+          "title": "03_product_manual",
+          "section": "설치 및 연동",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "NovaDesk 도입은 세 단계로 진행된다. 첫째, 관리자 계정을 생성한다. 둘째, 워크스페이스를 생성한다. 셋째, 구성원을 초대하거나 SSO를 연동한다. SSO는 SAML 2.0을 지원하며, 일반적인 설치와 연동은"
+        },
+        {
+          "rank": 4,
+          "score": 0.540469,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 5,
+          "score": 0.539871,
+          "title": "06_customer_support_faq",
+          "section": "장애 SLA",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "NovaDesk는 월 가용성 99.9%를 보장한다. 월 가용성이 99.9%에 미달한 경우 월 구독료의 10%를 크레딧으로 지급한다. 가용성이 99.0%에 미달한 경우 월 구독료의 25%를 크레딧으로 지급한다. 장애 "
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "language": "ko",
+      "question": "신규 입사자에게 지급되는 장비는 무엇인가요?",
+      "gold_document": "05_it_onboarding",
+      "gold_section": "장비 지급",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.746774,
+          "title": "05_it_onboarding",
+          "section": "장비 지급",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "신규 입사자에게는 노트북 1대, 모니터 1대, 키보드와 마우스를 지급한다. 장비를 수령할 때는 장비 수령 확인서에 서명해야 한다. 개인 장비를 업무에 사용하는 것은 금지되며, 회사 장비에 문제가 생긴 경우 IT 지원"
+        },
+        {
+          "rank": 2,
+          "score": 0.575742,
+          "title": "05_it_onboarding",
+          "section": "입사 첫날 계정",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "인사팀은 신규 입사자의 계정을 입사 3영업일 전에 신청한다. 이메일과 그룹웨어 계정은 입사 당일 오전 10시까지 발급된다. 신규 입사자는 초기 비밀번호를 첫 로그인 시 반드시 변경하고 MFA를 등록해야 한다. 계정에"
+        },
+        {
+          "rank": 3,
+          "score": 0.513508,
+          "title": "05_it_onboarding",
+          "section": "퇴사 장비 반납",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "퇴사자는 퇴사일 당일에 IT팀에 노트북, 모니터, 주변기기 등 회사 장비를 반납해야 한다. 계정은 퇴사일 18:00에 비활성화된다. 장비 반납 시 반납 확인서에 서명하며, 반납하지 않은 장비가 있는 경우 퇴사 절차가"
+        },
+        {
+          "rank": 4,
+          "score": 0.490992,
+          "title": "03_product_manual",
+          "section": "설치 및 연동",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "NovaDesk 도입은 세 단계로 진행된다. 첫째, 관리자 계정을 생성한다. 둘째, 워크스페이스를 생성한다. 셋째, 구성원을 초대하거나 SSO를 연동한다. SSO는 SAML 2.0을 지원하며, 일반적인 설치와 연동은"
+        },
+        {
+          "rank": 5,
+          "score": 0.489363,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "language": "zh",
+      "question": "如何申请 VPN？批准后多久开通？",
+      "gold_document": "05_it_onboarding",
+      "gold_section": "VPN 및 원격 접속",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.728271,
+          "title": "05_it_onboarding",
+          "section": "VPN 및 원격 접속",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "VPN이 필요한 구성원은 IT 포털에서 VPN을 신청해야 한다. 팀장의 승인 후 1영업일 이내에 VPN 계정이 개통된다. VPN 접속 시에는 MFA가 필수이며, 공용 Wi-Fi에서 VPN 없이 업무 시스템에 접속하는"
+        },
+        {
+          "rank": 2,
+          "score": 0.554661,
+          "title": "05_it_onboarding",
+          "section": "소프트웨어 요청",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "업무에 필요한 소프트웨어는 IT 포털의 '소프트웨어 요청' 메뉴에서 신청한다. IT팀은 라이선스 보유 여부를 확인한 후 3영업일 이내에 설치를 완료한다. 승인되지 않은 소프트웨어를 임의로 설치하는 것은 금지된다. 유"
+        },
+        {
+          "rank": 3,
+          "score": 0.543296,
+          "title": "01_hr_leave_policy",
+          "section": "재택근무",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "재택근무는 주 2일까지 가능하며, 팀장의 사전 승인이 필요하다. 화요일과 목요일을 재택근무 권장일로 운영한다. 재택근무 중에는 회사 VPN과 다중 인증(MFA)을 반드시 사용해야 하며, 공용 Wi-Fi 사용은 금지한"
+        },
+        {
+          "rank": 4,
+          "score": 0.528016,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 5,
+          "score": 0.525626,
+          "title": "06_customer_support_faq",
+          "section": "비밀번호 재설정",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "비밀번호를 잊은 경우 로그인 화면의 '비밀번호 찾기'를 선택한다. 가입한 이메일 주소로 재설정 링크가 발송되며, 링크는 30분간 유효하다. 비밀번호 재설정을 5회 실패한 경우 관리자 또는 고객 지원팀에 문의해야 한다"
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "language": "en",
+      "question": "What are the IT support hours and response targets?",
+      "gold_document": "05_it_onboarding",
+      "gold_section": "IT 지원 시간",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.757046,
+          "title": "05_it_onboarding",
+          "section": "IT 지원 시간",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "IT 지원팀은 평일 09:00~18:00에 운영하며 점심시간 12:00~13:00에는 전화 지원이 제한된다. 일반 문의의 응답 목표 시간은 4시간이며, 긴급 장애는 24시간 당직 번호로 연락할 수 있다. 긴급 장애의"
+        },
+        {
+          "rank": 2,
+          "score": 0.590232,
+          "title": "06_customer_support_faq",
+          "section": "지원 채널 및 시간",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk 고객 지원은 이메일(support@novadesk.example), 채팅, 전화(1600-0000)로 제공한다. 지원 시간은 평일 09:00~18:00이며 주말과 공휴일은 휴무이다. 긴급 장애는 24"
+        },
+        {
+          "rank": 3,
+          "score": 0.531683,
+          "title": "05_it_onboarding",
+          "section": "소프트웨어 요청",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "업무에 필요한 소프트웨어는 IT 포털의 '소프트웨어 요청' 메뉴에서 신청한다. IT팀은 라이선스 보유 여부를 확인한 후 3영업일 이내에 설치를 완료한다. 승인되지 않은 소프트웨어를 임의로 설치하는 것은 금지된다. 유"
+        },
+        {
+          "rank": 4,
+          "score": 0.508205,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        },
+        {
+          "rank": 5,
+          "score": 0.505814,
+          "title": "05_it_onboarding",
+          "section": "입사 첫날 계정",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "인사팀은 신규 입사자의 계정을 입사 3영업일 전에 신청한다. 이메일과 그룹웨어 계정은 입사 당일 오전 10시까지 발급된다. 신규 입사자는 초기 비밀번호를 첫 로그인 시 반드시 변경하고 MFA를 등록해야 한다. 계정에"
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "language": "ko",
+      "question": "소프트웨어 설치를 요청하면 어떻게 처리되나요?",
+      "gold_document": "05_it_onboarding",
+      "gold_section": "소프트웨어 요청",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.743517,
+          "title": "05_it_onboarding",
+          "section": "소프트웨어 요청",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "업무에 필요한 소프트웨어는 IT 포털의 '소프트웨어 요청' 메뉴에서 신청한다. IT팀은 라이선스 보유 여부를 확인한 후 3영업일 이내에 설치를 완료한다. 승인되지 않은 소프트웨어를 임의로 설치하는 것은 금지된다. 유"
+        },
+        {
+          "rank": 2,
+          "score": 0.58973,
+          "title": "03_product_manual",
+          "section": "설치 및 연동",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "NovaDesk 도입은 세 단계로 진행된다. 첫째, 관리자 계정을 생성한다. 둘째, 워크스페이스를 생성한다. 셋째, 구성원을 초대하거나 SSO를 연동한다. SSO는 SAML 2.0을 지원하며, 일반적인 설치와 연동은"
+        },
+        {
+          "rank": 3,
+          "score": 0.554619,
+          "title": "04_security_policy",
+          "section": "기기 보안",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "회사가 지급한 노트북은 전체 디스크 암호화가 필수이며, 5분 이상 자리를 비울 경우 자동 잠금이 설정되어야 한다. 운영체제와 백신 소프트웨어는 최신 상태로 유지해야 한다. 승인되지 않은 개인 USB 메모리 사용은 금"
+        },
+        {
+          "rank": 4,
+          "score": 0.554424,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        },
+        {
+          "rank": 5,
+          "score": 0.542147,
+          "title": "05_it_onboarding",
+          "section": "장비 지급",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "신규 입사자에게는 노트북 1대, 모니터 1대, 키보드와 마우스를 지급한다. 장비를 수령할 때는 장비 수령 확인서에 서명해야 한다. 개인 장비를 업무에 사용하는 것은 금지되며, 회사 장비에 문제가 생긴 경우 IT 지원"
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "language": "ko",
+      "question": "고객 지원 채널과 운영 시간은 어떻게 되나요?",
+      "gold_document": "06_customer_support_faq",
+      "gold_section": "지원 채널 및 시간",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.718583,
+          "title": "06_customer_support_faq",
+          "section": "지원 채널 및 시간",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk 고객 지원은 이메일(support@novadesk.example), 채팅, 전화(1600-0000)로 제공한다. 지원 시간은 평일 09:00~18:00이며 주말과 공휴일은 휴무이다. 긴급 장애는 24"
+        },
+        {
+          "rank": 2,
+          "score": 0.665224,
+          "title": "05_it_onboarding",
+          "section": "IT 지원 시간",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "IT 지원팀은 평일 09:00~18:00에 운영하며 점심시간 12:00~13:00에는 전화 지원이 제한된다. 일반 문의의 응답 목표 시간은 4시간이며, 긴급 장애는 24시간 당직 번호로 연락할 수 있다. 긴급 장애의"
+        },
+        {
+          "rank": 3,
+          "score": 0.571373,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        },
+        {
+          "rank": 4,
+          "score": 0.544062,
+          "title": "01_hr_leave_policy",
+          "section": "재택근무",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "재택근무는 주 2일까지 가능하며, 팀장의 사전 승인이 필요하다. 화요일과 목요일을 재택근무 권장일로 운영한다. 재택근무 중에는 회사 VPN과 다중 인증(MFA)을 반드시 사용해야 하며, 공용 Wi-Fi 사용은 금지한"
+        },
+        {
+          "rank": 5,
+          "score": 0.53521,
+          "title": "06_customer_support_faq",
+          "section": "계약 및 견적",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "계약 및 견적을 원하는 고객은 영업팀에 견적을 요청할 수 있으며, 영업팀은 3영업일 이내에 회신한다. 연간 계약 시 15% 할인, 2년 계약 시 20% 할인을 제공한다. 견적의 유효 기간은 발급일로부터 30일이다."
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "language": "ko",
+      "question": "구독 환불 정책은 어떻게 되나요?",
+      "gold_document": "06_customer_support_faq",
+      "gold_section": "환불 정책",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.753852,
+          "title": "06_customer_support_faq",
+          "section": "환불 정책",
+          "page": null,
+          "chunk_index": 1,
+          "snippet": "구독 시작 후 7일 이내에 환불을 요청하면 전액 환불한다. 7일이 지난 경우 연간 구독은 잔여 기간에 비례하여 환불하며, 월 구독은 환불하지 않는다. 환불 요청은 결제 담당 채널을 통해 접수해야 하며, 환불 처리에는"
+        },
+        {
+          "rank": 2,
+          "score": 0.530405,
+          "title": "06_customer_support_faq",
+          "section": "장애 SLA",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "NovaDesk는 월 가용성 99.9%를 보장한다. 월 가용성이 99.9%에 미달한 경우 월 구독료의 10%를 크레딧으로 지급한다. 가용성이 99.0%에 미달한 경우 월 구독료의 25%를 크레딧으로 지급한다. 장애 "
+        },
+        {
+          "rank": 3,
+          "score": 0.472101,
+          "title": "06_customer_support_faq",
+          "section": "비밀번호 재설정",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "비밀번호를 잊은 경우 로그인 화면의 '비밀번호 찾기'를 선택한다. 가입한 이메일 주소로 재설정 링크가 발송되며, 링크는 30분간 유효하다. 비밀번호 재설정을 5회 실패한 경우 관리자 또는 고객 지원팀에 문의해야 한다"
+        },
+        {
+          "rank": 4,
+          "score": 0.467434,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        },
+        {
+          "rank": 5,
+          "score": 0.462217,
+          "title": "02_expense_policy",
+          "section": "영수증 및 정산 기한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "출장 및 비용 사용 후 정산은 출장 종료일로부터 7영업일 이내에 제출해야 한다. 영수증 원본 또는 전자영수증을 반드시 첨부해야 하며, 영수증이 없는 경우에는 사용 사유서와 팀장 확인을 첨부한다. 정산 기한을 초과한 "
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "language": "zh",
+      "question": "NovaDesk 的服务可用性 SLA 是多少？未达标时如何补偿？",
+      "gold_document": "06_customer_support_faq",
+      "gold_section": "장애 SLA",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.767979,
+          "title": "06_customer_support_faq",
+          "section": "장애 SLA",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "NovaDesk는 월 가용성 99.9%를 보장한다. 월 가용성이 99.9%에 미달한 경우 월 구독료의 10%를 크레딧으로 지급한다. 가용성이 99.0%에 미달한 경우 월 구독료의 25%를 크레딧으로 지급한다. 장애 "
+        },
+        {
+          "rank": 2,
+          "score": 0.660788,
+          "title": "03_product_manual",
+          "section": "API 및 제한",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "NovaDesk는 REST API를 제공하며 API 키 방식으로 인증한다. 분당 호출 제한은 Basic 60회, Pro 300회, Enterprise는 계약에 따라 협의한다. 일일 호출 한도는 Basic 10,000"
+        },
+        {
+          "rank": 3,
+          "score": 0.658088,
+          "title": "03_product_manual",
+          "section": "보증 및 지원",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "NovaDesk의 하드웨어 제품은 구매일로부터 12개월의 보증 기간을 제공한다. 보증 기간 내 하드웨어 결함이 발생한 경우 무상 수리 또는 교체를 지원한다. 소프트웨어 업데이트는 보증 기간과 관계없이 제공되며, 기술"
+        },
+        {
+          "rank": 4,
+          "score": 0.617766,
+          "title": "03_product_manual",
+          "section": "제품 개요",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk는 기업용 지식 검색과 고객지원 자동화를 위한 SaaS 제품이다. 사내 문서, 매뉴얼, FAQ, 상담 이력을 통합 검색하고, AI가 출처와 함께 답변을 제안한다. 클라우드 서비스와 온프레미스 설치를 모"
+        },
+        {
+          "rank": 5,
+          "score": 0.595208,
+          "title": "06_customer_support_faq",
+          "section": "지원 채널 및 시간",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "NovaDesk 고객 지원은 이메일(support@novadesk.example), 채팅, 전화(1600-0000)로 제공한다. 지원 시간은 평일 09:00~18:00이며 주말과 공휴일은 휴무이다. 긴급 장애는 24"
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "language": "en",
+      "question": "How can customers export their data and how long is data retained after contract termination?",
+      "gold_document": "06_customer_support_faq",
+      "gold_section": "데이터 내보내기",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.647577,
+          "title": "06_customer_support_faq",
+          "section": "데이터 내보내기",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "관리자는 관리자 콘솔의 '데이터 내보내기' 메뉴에서 데이터를 CSV 또는 JSON 형식으로 내보낼 수 있다. 내보내기 요청은 최대 30일 이내에 처리되며, 대용량 데이터는 분할하여 제공한다. 계약이 종료된 경우 고객"
+        },
+        {
+          "rank": 2,
+          "score": 0.533128,
+          "title": "06_customer_support_faq",
+          "section": "계약 및 견적",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "계약 및 견적을 원하는 고객은 영업팀에 견적을 요청할 수 있으며, 영업팀은 3영업일 이내에 회신한다. 연간 계약 시 15% 할인, 2년 계약 시 20% 할인을 제공한다. 견적의 유효 기간은 발급일로부터 30일이다."
+        },
+        {
+          "rank": 3,
+          "score": 0.529019,
+          "title": "04_security_policy",
+          "section": "외부 공유",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "기밀 데이터와 개인정보를 외부에 공유할 때는 부서장의 승인을 받아야 한다. 링크 공유를 사용하는 경우에는 접근 암호를 설정하고 링크 만료 기간을 7일로 제한해야 한다. 외부로 이메일을 발송할 때는 수신자와 첨부 파일"
+        },
+        {
+          "rank": 4,
+          "score": 0.503992,
+          "title": "04_security_policy",
+          "section": "데이터 분류",
+          "page": null,
+          "chunk_index": 3,
+          "snippet": "회사 데이터는 공개(Public), 내부(Internal), 기밀(Confidential), 개인정보(PII)의 네 가지 등급으로 분류한다. 공개 데이터는 외부에 공개할 수 있는 정보이며, 내부 데이터는 사내 구성원"
+        },
+        {
+          "rank": 5,
+          "score": 0.474976,
+          "title": "05_it_onboarding",
+          "section": "퇴사 장비 반납",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "퇴사자는 퇴사일 당일에 IT팀에 노트북, 모니터, 주변기기 등 회사 장비를 반납해야 한다. 계정은 퇴사일 18:00에 비활성화된다. 장비 반납 시 반납 확인서에 서명하며, 반납하지 않은 장비가 있는 경우 퇴사 절차가"
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "language": "ko",
+      "question": "비밀번호를 잊어버렸을 때 어떻게 재설정하나요?",
+      "gold_document": "06_customer_support_faq",
+      "gold_section": "비밀번호 재설정",
+      "rank": 1,
+      "recall_at_k": true,
+      "recall_at_1": true,
+      "reciprocal_rank": 1.0,
+      "hits": [
+        {
+          "rank": 1,
+          "score": 0.764575,
+          "title": "06_customer_support_faq",
+          "section": "비밀번호 재설정",
+          "page": null,
+          "chunk_index": 4,
+          "snippet": "비밀번호를 잊은 경우 로그인 화면의 '비밀번호 찾기'를 선택한다. 가입한 이메일 주소로 재설정 링크가 발송되며, 링크는 30분간 유효하다. 비밀번호 재설정을 5회 실패한 경우 관리자 또는 고객 지원팀에 문의해야 한다"
+        },
+        {
+          "rank": 2,
+          "score": 0.675185,
+          "title": "04_security_policy",
+          "section": "계정 및 비밀번호",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "모든 계정은 개인별로 발급하며 타인과 공유할 수 없다. 비밀번호는 12자 이상이어야 하며 대문자, 소문자, 숫자, 특수문자 중 3종 이상을 포함해야 한다. 비밀번호는 90일마다 변경해야 하며, 최근 5개 비밀번호는 "
+        },
+        {
+          "rank": 3,
+          "score": 0.547732,
+          "title": "04_security_policy",
+          "section": "기기 보안",
+          "page": null,
+          "chunk_index": 2,
+          "snippet": "회사가 지급한 노트북은 전체 디스크 암호화가 필수이며, 5분 이상 자리를 비울 경우 자동 잠금이 설정되어야 한다. 운영체제와 백신 소프트웨어는 최신 상태로 유지해야 한다. 승인되지 않은 개인 USB 메모리 사용은 금"
+        },
+        {
+          "rank": 4,
+          "score": 0.533678,
+          "title": "05_it_onboarding",
+          "section": "입사 첫날 계정",
+          "page": null,
+          "chunk_index": 0,
+          "snippet": "인사팀은 신규 입사자의 계정을 입사 3영업일 전에 신청한다. 이메일과 그룹웨어 계정은 입사 당일 오전 10시까지 발급된다. 신규 입사자는 초기 비밀번호를 첫 로그인 시 반드시 변경하고 MFA를 등록해야 한다. 계정에"
+        },
+        {
+          "rank": 5,
+          "score": 0.506089,
+          "title": "05_it_onboarding",
+          "section": "퇴사 장비 반납",
+          "page": null,
+          "chunk_index": 5,
+          "snippet": "퇴사자는 퇴사일 당일에 IT팀에 노트북, 모니터, 주변기기 등 회사 장비를 반납해야 한다. 계정은 퇴사일 18:00에 비활성화된다. 장비 반납 시 반납 확인서에 서명하며, 반납하지 않은 장비가 있는 경우 퇴사 절차가"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "date": "2027-01-02T17:17:51",
+    "corpus": "D:\\Work_base\\Code_Base\\AI_firdt_test\\dream-rag\\eval\\corpus\\enterprise",
+    "questions": "D:\\Work_base\\Code_Base\\AI_firdt_test\\dream-rag\\eval\\questions.jsonl",
+    "max_tokens": 400,
+    "overlap": 80,
+    "model": "BAAI/bge-m3",
+    "vector_store": "Qdrant local"
+  }
+}

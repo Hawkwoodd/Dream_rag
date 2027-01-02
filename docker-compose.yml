@@ -1,0 +1,14 @@
+services:
+  dreamrag:
+    build: .
+    container_name: dream-rag-demo
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      # bge-m3 权重不进镜像，运行时只读挂载（需先在本地准备好 ./bge-m3）
+      - ./bge-m3:/app/bge-m3:ro
+      # Qdrant 本地库 + SQLite 会话库持久化
+      - ./data:/app/data
+    restart: unless-stopped

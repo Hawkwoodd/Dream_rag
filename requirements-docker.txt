@@ -1,0 +1,10 @@
+# DreamRAG Docker/Streamlit 演示所需的最小依赖（与本地 conda 环境版本对齐）
+# 注意：torch 在 Dockerfile 中通过 PyTorch CPU index 单独安装，避免拉取 CUDA 体积。
+streamlit==1.69.0
+python-dotenv==1.2.5
+pymupdf==2.3
+sentence-transformers==6.3.0
+qdrant-client==1.21.0
+openai==3.76.1
+sqlalchemy==2.1.10
+numpy==2.4.6
